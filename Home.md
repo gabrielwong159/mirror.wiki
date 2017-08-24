@@ -3,6 +3,7 @@
 ### Hardware requirements
 You should have the following:
 * 1x Two-way mirror
+* 1x Mini Mirror mount
 * 1x Raspberry Pi Model 3B with minimum 16GB SD card
 * 1x 13.3” Screen with 12V Power Adapter
 * 1x Personal Mouse/Keyboard for initial setup
